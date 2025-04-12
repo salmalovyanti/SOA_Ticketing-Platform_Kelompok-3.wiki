@@ -8,6 +8,10 @@
 ![Tikeroo](https://github.com/user-attachments/assets/7fa78794-878d-4df0-8604-ec9b8d744b08)
 
 ## Event Details Page
-![tickeroo - detail events](https://github.com/user-attachments/assets/da54fc6d-43fc-4e4c-89ef-4c52cf933ca6)
+![tickeroo - detail events](https://github.com/user-attachments/assets/8143f71f-a035-4ad4-8011-c303a00e0975)
+
+## Choosing Tickets Page
+![tickeroo - choose tickets](https://github.com/user-attachments/assets/61b9fba5-0c26-44b0-8e3a-80415f4f5756)
+
 
 ### Link: https://www.figma.com/design/wsjGexRIzlviWoDWurC6r7/Mockup-Servis-(Tiket)?node-id=0-1&t=jKF3Vd9E4xQNSZ1u-1
