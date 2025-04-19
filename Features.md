@@ -1,4 +1,4 @@
-## 👤 User Management
+### 👤 User Management
 1. Registrasi pengguna baru
 2. Melihat semua pengguna
 3. Melihat detail pengguna tertentu
@@ -7,6 +7,7 @@
 6. Mengunggah foto profil
 7. Simpan token user
 8. Simpan dan ambil riwayat pencarian user
+
 
 ## 🎪 Event Management
 1. Melihat semua event yang tersedia
