@@ -2,4 +2,4 @@
 
 Rancangan Database
 
-![Rancangan Database](https://github.com/user-attachments/assets/45fac2c8-ddfb-426f-9098-1bc18d31f744)
+![image](https://github.com/user-attachments/assets/1773cdad-0991-4087-a6a8-1289ef1de8f1)
