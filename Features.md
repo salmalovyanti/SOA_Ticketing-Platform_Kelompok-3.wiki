@@ -8,8 +8,6 @@
 7. Simpan token user
 8. Simpan dan ambil riwayat pencarian user
 
-***
-
 ## 🎪 Event Management
 1. Melihat semua event yang tersedia
 2. Menambahkan event baru
@@ -26,23 +24,17 @@
 13. Preload detail event
 14. Hitung & simpan jumlah view event
 
-***
-
 ## 📍 Location & Venue Management
 1. Menampilkan dan mengelola daftar lokasi
 2. Menambahkan lokasi baru untuk event
 3. Mengelola data venue
 4. Melihat, mengedit, dan menghapus data venue
 
-***
-
 ## 🗂️ Category Management
 1. Menampilkan semua kategori event
 2. Menambahkan kategori event
 3. Melihat dan mengedit detail kategori
 4. Menghapus kategori event
-
-***
 
 ## 💳 Orders & Transactions
 1. Membuat pesanan tiket (order)
@@ -55,15 +47,11 @@
 9. Lihat semua tiket yang dibeli oleh user
 10. Leaderboard pembeli terbanyak
 
-***
-
 ## 🛒 Cart & Wishlist Management
 1. Tambah tiket ke keranjang
 2. Lihat isi keranjang
 3. Tambah event ke wishlist
 4. Lihat wishlist user
-
-***
 
 ## 🎫 Ticket Management
 1. Menambahkan tiket baru ke dalam event
@@ -77,8 +65,6 @@
 9. Booking lock kursi
 10. Cek apakah kursi sudah dikunci
 11. Batalkan tiket yang sudah dibayar
-
-***
 
 ## 💵 Promo & Discount Management
 1. Klaim promo code & hitung potongan otomatis
