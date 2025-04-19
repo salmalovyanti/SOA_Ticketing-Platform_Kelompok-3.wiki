@@ -1,4 +1,4 @@
-## User Management
+## 👤 User Management
 1. Registrasi pengguna baru
 2. Melihat semua pengguna
 3. Melihat detail pengguna tertentu
@@ -10,7 +10,7 @@
 
 ***
 
-## Event Management
+## 🎪 Event Management
 1. Melihat semua event yang tersedia
 2. Menambahkan event baru
 3. Melihat detail event
@@ -28,7 +28,7 @@
 
 ***
 
-## Location & Venue Management
+## 📍 Location & Venue Management
 1. Menampilkan dan mengelola daftar lokasi
 2. Menambahkan lokasi baru untuk event
 3. Mengelola data venue
@@ -36,7 +36,7 @@
 
 ***
 
-##  Category Management
+## 🗂️ Category Management
 1. Menampilkan semua kategori event
 2. Menambahkan kategori event
 3. Melihat dan mengedit detail kategori
@@ -44,7 +44,7 @@
 
 ***
 
-## Orders & Transactions
+## 💳 Orders & Transactions
 1. Membuat pesanan tiket (order)
 2. Melihat daftar semua pesanan
 3. Mengelola detail setiap pesanan
@@ -57,7 +57,7 @@
 
 ***
 
-##  Cart & Wishlist Management
+## 🛒 Cart & Wishlist Management
 1. Tambah tiket ke keranjang
 2. Lihat isi keranjang
 3. Tambah event ke wishlist
@@ -65,7 +65,7 @@
 
 ***
 
-## Ticket Management
+## 🎫 Ticket Management
 1. Menambahkan tiket baru ke dalam event
 2. Melihat semua tiket atau tiket spesifik
 3. Mengedit atau menghapus tiket
@@ -80,5 +80,5 @@
 
 ***
 
-## Promo & Discount Management
+## 💵 Promo & Discount Management
 1. Klaim promo code & hitung potongan otomatis
