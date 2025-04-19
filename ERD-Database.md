@@ -1,4 +1,4 @@
-### Database ticketing_platform
+### Database `ticketing_platform`
 
 Rancangan Database
 
